@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Mouvement p5.js</title>
+
+    <!-- Charger p5.js depuis CDN -->
+    <script src="https://unpkg.com/@ffmpeg/ffmpeg@0.12.6/dist/ffmpeg.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/addons/p5.sound.min.js"></script>
+    <script src="sketch.js"></script>
+
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden; /* ✅ empêche le scroll et le fond blanc */
+        height: 100%;
+        font-family: monospace;
+      }
+
+      canvas {
+        display: block; /* ✅ évite le petit espace blanc sous le canvas */
+      }
+
+      #header {
+        display: flex;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 10;
+      }
+
+      #header button {
+        flex: 1; /* chaque bouton prend 25% de l'espace */
+        padding: 15px 0;
+        font-family: monospace;
+        font-size: 16px;
+        border: none;
+        background: #eee;
+        cursor: pointer;
+      }
+
+      #header button:hover {
+        background: #ccc;
+      }
+    </style>
+  </head>
+
+  <body></body>
+</html>
