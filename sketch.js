@@ -19,7 +19,7 @@ let headerHeight = 50; // hauteur du header
 function setup() {
   createCanvas(windowWidth, windowHeight);
   capture = createCapture(VIDEO); // création capture vidéo
-  capture.size(windowWidth, windowHeight - headerHeight); // ✅ taille adaptative
+  capture.size(windowWidth, windowHeight - headerHeight); // taille adaptative
   capture.hide(); // cacher le flux video
 
   //config texte
